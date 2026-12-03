@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.2026.12.0 (schema 2)
+
+### Database (availability rebuilt from PKHeX.Core 26.10.18)
+
+* **Schema 1 → 2.** The meaning of the data in `SpeciesGameAvailability` and `FormGameAvailability` changed: they now describe what PKHeX.Core 26.10.18 can create legally, not 25.11.07. Table and column definitions are unchanged, but queries that assumed the old rows (for example "Z-A hides 212 species") give different results.
+* `SpeciesGameAvailability`: 4637 rows (was 4507). Legends: Z-A now hides 636 species (was 212), because PKHeX 26 no longer accepts species that only arrived by transfer; Mewtwo, Espeon, Umbreon, Pupitar, Hoopa, Volcanion and Zygarde are legal there. Legends: Arceus rows keep their manual entries.
+* `FormGameAvailability`: 585 rows (was 731). Forms that PKHeX 26 now reaches from the Form combo (for example Furfrou and Unown in several games) are no longer `own_encounter`.
+* `Metadata`: `SpeciesAvailabilityVersion` and `FormAvailabilityVersion` = `2026.12.0`, sources `PKHeX.Core 26.10.18`.
+* Migration: apps on schema 1 (Max Potion 1.0.x, .NET 9) keep using `1.2026.11.0`. Max Potion 1.1.0 (.NET 10) requires schema 2.
+* Loaders: `hotfixes/fix_species_availability` and `hotfixes/fix_form_availability` in `exxeguttor-context` (revision of 2026-12).
+
 ## Unreleased (documentation and versioning)
 
 ### Documentation

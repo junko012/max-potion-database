@@ -318,7 +318,7 @@ EvolutionChains                484
 EvolutionConditions          3,294
 FormEvolutionChains             54
 FormEvolutionConditions        340
-FormGameAvailability           731
+FormGameAvailability           585
 Games                           24
 HiddenItems                     12
 ItemDescriptions            12,738
@@ -332,7 +332,7 @@ Moves                          937
 Species                      1,350
 SpeciesAbilities             2,926
 SpeciesFlavorText           20,314
-SpeciesGameAvailability      4,507
+SpeciesGameAvailability      4,637
 SpeciesTypes                 2,115
 TypeEffectiveness              120
 ```
